@@ -1,18 +1,16 @@
 Dokumentacja do zadania 1.
 
-**1) launch/turtle.launch **
+**1) launch/turtle.launch**
 Plik zawierający instrukcje do uruchamiania węzłów wykorzystywanych w systemie 
 
-**2) scripts/talker.py ** 
+**2) scripts/talker.py** 
 Program do sterowania żółwiem przy pomocy klawiatury. Program zapewnia sterowanie za pomocą następujących przycisków (ładowanych z serwera parametru _roscore_): w - do przodu; s - do tyłu; a - w lewo; d - w prawo
 
 **3) Uruchomienie**
-I terminal 
-$ roscore
-
-II terminal
-$ cdcatkin_ws
-$ source devel/setup.bash
-$ roslaunch zad1 turlte.launch 
+1. I terminal: `$ roscore`
+2. II terminal: `$ cd catkin_ws`  `$ source devel/setup.bash`
+`$ roslaunch zad1 turlte.launch `
 
 4) Schemat sturktury systemu
+
+***
