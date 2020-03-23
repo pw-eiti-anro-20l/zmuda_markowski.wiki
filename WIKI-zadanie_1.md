@@ -5,6 +5,7 @@ Plik zawierający instrukcje do uruchamiania węzłów wykorzystywanych w system
 
 **2) scripts/talker.py** 
 Program do sterowania żółwiem przy pomocy klawiatury. Program zapewnia sterowanie za pomocą następujących przycisków (ładowanych z serwera parametru _roscore_): w - do przodu; s - do tyłu; a - w lewo; d - w prawo
+* **Do poprawnego działania programu talker.py wymagana jest instalacja modułu [curtsies](https://pypi.org/project/curtsies/) odpowiedzialnego za obsługę klawiatury.**
 
 **3) Uruchomienie**
 1. I terminal: 
