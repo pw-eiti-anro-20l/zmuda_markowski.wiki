@@ -1,6 +1,6 @@
 Dokumentacja do zadania 2. 
 
-**1) launch: move.launch and state.launch**
+**1) launch: move.launch and state.launch** =>programy do uruchomienia robota z ruchomymi i zablokowanymi stawami
 
 **2) script: convert_dh.py** =>program do przeliczania parametrów znajdujących się w **dh.json** i zapisania ich w pliku **urdf_val.yaml** 
 
