@@ -25,5 +25,5 @@
 3. `roslaunch lab3 nonkdl.launch model:=urdf/move.urdf` => Dla NONKDL_DKIN
 4. `roslaunch lab3 kdl_and_nonkdl.launch model:=urdf/move.urdf` => Dla KDL_DKIN i NONKDL_DKIN
 
-# Efekt końcowy widoczny poniżej po dodaniu w rviz, poprzez File -> Open Config i w oknie, które się pojawi wybrać plik o nazwię `good.rviz`
+### Efekt końcowy widoczny poniżej po dodaniu w rviz, poprzez File -> Open Config i w oknie, które się pojawi wybrać plik o nazwię `good.rviz`
 ![](https://github.com/pw-eiti-anro-20l/zmuda_markowski/blob/master/zad3/good.png)
