@@ -3,10 +3,11 @@
 * `launch`/`kdl_and_nonkdl.launch` => plik uruchamiający węzeł KDL_DKIN i NONKDL_DKIN
 * `launch`/`move.launch` => programy do uruchomienia robota z ruchomymi stawami
 * `launch`/`nonkdl.launch` => plik uruchamiający węzeł NONKDL_DKIN
-* `dh.json` => parametry robota w notacji DH
-* `urdf`/`move.urdf` => wizualizacja robota z ruchomymi stawami
 * `scripts`/`kdl.py` => skrypt do rozwiązywania prostej kinematyki manipulatora metodą analityczną z wykorzystaniem KDL
 * `scripts`/`nonkdl.py` => skrypt do rozwiązywania prostej kinematyki manipulatora metodą analityczną bez użycia KDL
+* `urdf`/`move.urdf` => wizualizacja robota z ruchomymi stawami
+* `dh.json` => parametry robota w notacji DH
+* `limit.json` => plik z ograniczeniami kinematyki 
 
 # Schematy
 1. Dla KDL_DKIN
@@ -19,4 +20,6 @@
 ![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad3/graph_kdl_and_nonkdl.bmp)
 
 # Instrukcja uruchomienia
-1. 
+1. Przed pierwszym uruchomieniem należy sprawdzić, czy w projekcie znajduje się plik `urdf_val.yaml`. Jeśli taki plik nie występuje to konieczne jest uruchomienie pliku `convert_dh.py`.
+2. 
+3. 
