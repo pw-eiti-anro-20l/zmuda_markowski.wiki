@@ -4,7 +4,7 @@
 * `launch`/`move.launch` => programy do uruchomienia robota z ruchomymi stawami
 * `launch`/`nonkdl.launch` => plik uruchamiający węzeł NONKDL_DKIN
 * `dh.json` => parametry robota w notacji DH
-* `urdf`/`movalbe.urdf` => wizualizacja robota z ruchomymi stawami
+* `urdf`/`move.urdf` => wizualizacja robota z ruchomymi stawami
 * `scripts`/`kdl.py` => skrypt do rozwiązywania prostej kinematyki manipulatora metodą analityczną z wykorzystaniem KDL
 * `scripts`/`nonkdl.py` => skrypt do rozwiązywania prostej kinematyki manipulatora metodą analityczną bez użycia KDL
 
@@ -19,4 +19,4 @@
 ![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad3/graph_kdl_and_nonkdl.bmp)
 
 # Instrukcja uruchomienia
-
+1. 
