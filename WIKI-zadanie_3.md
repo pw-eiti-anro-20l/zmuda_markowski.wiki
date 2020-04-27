@@ -7,7 +7,16 @@
 * `urdf`/`movalbe.urdf` => wizualizacja robota z ruchomymi stawami
 * `scripts`/`kdl.py` => skrypt do rozwiązywania prostej kinematyki manipulatora metodą analityczną z wykorzystaniem KDL
 * `scripts`/`nonkdl.py` => skrypt do rozwiązywania prostej kinematyki manipulatora metodą analityczną bez użycia KDL
+
 # Schematy
+1. Dla KDL_DKIN
+![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad3/kdl_graph.bmp)
+
+2. Dla NONKDL_DKIN
+![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad3/nonkdl_graph.bmp)
+
+3. Dla KDL_DKIN i NONKDL_DKIN
+![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad3/graph_kdl_and_nonkdl.bmp)
 
 # Instrukcja uruchomienia
 
