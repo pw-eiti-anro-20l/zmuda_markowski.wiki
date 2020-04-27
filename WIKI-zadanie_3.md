@@ -21,5 +21,6 @@
 
 # Instrukcja uruchomienia
 1. Przed pierwszym uruchomieniem należy sprawdzić, czy w projekcie znajduje się plik `urdf_val.yaml`. Jeśli taki plik nie występuje to konieczne jest uruchomienie pliku `convert_dh.py`.
-2. 
-3. 
+2. `roslaunch lab3 kdl.launch` => Dla KDL_DKIN
+3. `roslaunch lab3 nonkdl.launch` => Dla NONKDL_DKIN
+4. `roslaunch lab3 kdl_and_nonkdl.launch` => Dla KDL_DKIN i NONKDL_DKIN
