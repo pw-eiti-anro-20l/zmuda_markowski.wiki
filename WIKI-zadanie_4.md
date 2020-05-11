@@ -21,7 +21,7 @@ Przykładowe uruchomienie: `rosrun zad4 scripts/ocmd.py 0.2 0.5 0 0.2 0.1 0.0 3.
 
 # Schematy
 1. Struktura systemu dla węzła jint
-![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad4/jint_graph.bmp)
+![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad4/jint_graph.png)
 
 2. Struktura systemu dla węzła oint
 ![](https://raw.githubusercontent.com/pw-eiti-anro-20l/zmuda_markowski/master/zad4/oint_graph.bmp)
